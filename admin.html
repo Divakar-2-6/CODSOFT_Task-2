@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Diva's | Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>Admin Panel</h1>
+            <p class="subtitle">Manage Inspiration</p>
+        </header>
+
+        <main id="admin-login" class="fade-in">
+            <div class="quote-card" style="padding: 2rem; max-width: 400px; margin: auto;">
+                <h2 style="margin-bottom: 1.5rem; text-align: center;">Login</h2>
+                <input type="password" id="admin-password" placeholder="Enter Access Key"
+                    style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border); background: var(--surface); color: var(--text-main); margin-bottom: 1rem;">
+                <button id="login-btn" class="primary" style="width: 100%; justify-content: center;">Enter
+                    Dashboard</button>
+            </div>
+        </main>
+
+        <main id="admin-dashboard" class="fade-in" style="display: none;">
+            <div class="quote-card" style="padding: 2rem; margin-bottom: 2rem;">
+                <h2 style="margin-bottom: 1.5rem;">Add New Quote</h2>
+                <textarea id="new-quote-text" placeholder="Type the quote here..."
+                    style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border); background: var(--surface); color: var(--text-main); margin-bottom: 1rem; min-height: 100px; font-size: 1rem;"></textarea>
+                <input type="text" id="new-quote-author" placeholder="Author Name"
+                    style="width: 100%; padding: 0.75rem; border-radius: 0.5rem; border: 1px solid var(--border); background: var(--surface); color: var(--text-main); margin-bottom: 1.5rem;">
+                <button id="add-quote-btn" class="primary" style="width: 100%; justify-content: center;">Add
+                    Quote</button>
+            </div>
+
+            <div class="admin-quotes-header"
+                style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                <h3
+                    style="color: var(--text-muted); text-transform: uppercase; font-size: 0.875rem; letter-spacing: 0.1em;">
+                    Custom Quotes</h3>
+                <span id="quote-count" style="font-size: 0.875rem; color: var(--primary);">0 Quotes</span>
+            </div>
+
+            <div id="admin-quotes-list" class="favorites-list" style="display: flex;">
+                <!-- Custom quotes will be listed here -->
+            </div>
+        </main>
+
+        <nav>
+            <a href="index.html" class="nav-item">View App</a>
+            <div id="logout-btn" class="nav-item" style="color: var(--accent); display: none;">Logout</div>
+        </nav>
+    </div>
+
+    <script src="admin-logic.js"></script>
+</body>
+
+</html>
